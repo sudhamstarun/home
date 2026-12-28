@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Writing — Tarun Sudhams</title>
+  <title>notes — tarunsud.dev</title>
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -11,37 +11,39 @@
   <link rel="stylesheet" href="../assets/style.css" />
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav container">
-      <a class="brand" href="../">tarunsud<span class="accent">.dev</span></a>
-      <ul class="nav-links">
-        <li><a href="../#about">About</a></li>
-        <li><a href="../#work">Selected Work</a></li>
-        <li><a href="./">Writing</a></li>
-        <li><a href="../#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <div class="wrap">
+    <header class="prompt-bar">
+      <a class="prompt" href="../"><span class="path">~/tarunsud.dev/writing</span> <span class="sigil">$</span> ls</a>
+      <nav class="top-nav">
+        <a href="../">home</a>
+        <a href="../career/">career</a>
+        <a href="../work/">work</a>
+        <a href="../games/">games</a>
+      </nav>
+    </header>
 
-  <main class="container section">
-    <a class="back-link" href="../">← Back home</a>
-    <h1>Writing</h1>
-    <p class="lead">Notes on agentic systems, data engineering, local AI, and developer tooling.</p>
+    <main>
+      <div class="intro">
+        <h1>notes<span class="cursor" aria-hidden="true"></span></h1>
+        <div class="meta">occasional writing on agentic systems, data engineering, local ai &amp; tooling.</div>
+      </div>
 
-    <div class="post-list">
-      <a class="card post-row" href="hello-world.html">
-        <div>
-          <h3>Building a Minimal Home on the Web</h3>
-          <p class="muted">Why a zero-build static site beats a heavy framework for a personal homepage.</p>
-        </div>
-        <span class="post-date">Dec 2026</span>
-      </a>
-    </div>
-  </main>
+      <section>
+        <h2 class="sec-title">posts</h2>
+        <ul class="rows">
+          <li class="post-row">
+            <span class="post-date">2026-12-28</span>
+            <a href="hello-world.html">building a minimal home on the web</a>
+          </li>
+        </ul>
+      </section>
+    </main>
 
-  <footer class="site-footer container">
-    <span>© 2026 Tarun Sudhams</span>
-    <span class="muted">tarunsud.dev</span>
-  </footer>
+    <footer>
+      <span>tarun sudhams · 2026</span>
+      <span><a href="../">← cd ..</a></span>
+    </footer>
+  </div>
+  <script src="../assets/main.js"></script>
 </body>
 </html>

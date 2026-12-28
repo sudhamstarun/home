@@ -13,7 +13,7 @@
 
 ## Overview
 
-Lightweight static site built with plain HTML, CSS, and vanilla JavaScript — zero build step, instant GitHub Pages deployment, and styled with the Catppuccin Mocha palette.
+Lightweight static site built with plain HTML, CSS, and vanilla JavaScript — pure monochrome with a warm amber accent.
 
 ## Structure
 

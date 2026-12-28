@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>games — tarunsud.dev</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="prompt-bar">
+      <a class="prompt" href="../"><span class="path">~/games</span> <span class="sigil">$</span> steam --by-year</a>
+      <nav class="top-nav">
+        <a href="../">home</a>
+        <a href="../career/">career</a>
+        <a href="../work/">work</a>
+        <a href="../writing/">notes</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="intro">
+        <h1>games<span class="cursor" aria-hidden="true"></span></h1>
+        <div class="meta" id="steam-meta">loading steam library…</div>
+      </div>
+
+      <section>
+        <h2 class="sec-title">recently played (2 weeks)</h2>
+        <ul class="rows" id="steam-recent">
+          <li class="repo-desc">fetching from steam…</li>
+        </ul>
+      </section>
+
+      <div id="steam-years"></div>
+    </main>
+
+    <footer>
+      <span><a href="../">← cd ..</a></span>
+      <span>tarun sudhams · 2026</span>
+    </footer>
+  </div>
+
+  <script src="../assets/main.js"></script>
+  <script>
+    (async function loadSteam() {
+      const meta = document.getElementById("steam-meta");
+      const recentEl = document.getElementById("steam-recent");
+      const yearsEl = document.getElementById("steam-years");
+
+      function makeRow(g, hrsLabel) {
+        const li = document.createElement("li");
+        li.className = "game-row";
+        const iconUrl = g.icon ? g.icon.replace(/\s+/g, "") : null;
+        const img = iconUrl
+          ? `<img src="${iconUrl}" alt="" width="24" height="24" loading="lazy" />`
+          : `<span class="game-icon-ph"></span>`;
+        li.innerHTML = `${img}<a href="${g.url}" target="_blank" rel="noopener"></a><span class="repo-star">${hrsLabel}</span>`;
+        li.querySelector("a").textContent = g.name;
+        return li;
+      }
+
+      function renderSection(title, games, mode) {
+        const sec = document.createElement("section");
+        const h2 = document.createElement("h2");
+        h2.className = "sec-title";
+        h2.textContent = title;
+        const ul = document.createElement("ul");
+        ul.className = "rows";
+        games.forEach((g) => {
+          const hrs = mode === "recent" ? `${g.hours_2weeks}h / 2w` : `${g.hours_total}h`;
+          ul.appendChild(makeRow(g, hrs));
+        });
+        sec.appendChild(h2);
+        sec.appendChild(ul);
+        return sec;
+      }
+
+      try {
+        let res = await fetch("../data/steam.json");
+        if (!res.ok) {
+          res = await fetch("https://tarunsud-steam.tarun-sudhams1997.workers.dev");
+        }
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        meta.textContent = `${data.total_games} games in library · synced via steam web api`;
+
+        recentEl.innerHTML = "";
+        const recent = data.recent || [];
+        if (!recent.length) {
+          recentEl.innerHTML = `<li class="repo-desc">nothing played in the last 2 weeks.</li>`;
+        } else {
+          recent.forEach((g) => recentEl.appendChild(makeRow(g, `${g.hours_2weeks}h / 2w`)));
+        }
+
+        yearsEl.innerHTML = "";
+        const library = data.all || data.top || [];
+        const hasTimestamps = library.some((g) => g.last_played > 0);
+
+        if (hasTimestamps) {
+          const groups = new Map();
+          library.forEach((g) => {
+            const yr = g.last_played
+              ? String(new Date(g.last_played * 1000).getFullYear())
+              : "earlier";
+            if (!groups.has(yr)) groups.set(yr, []);
+            groups.get(yr).push(g);
+          });
+          const sortedYears = [...groups.keys()].sort((a, b) => {
+            if (a === "earlier") return 1;
+            if (b === "earlier") return -1;
+            return Number(b) - Number(a);
+          });
+          sortedYears.forEach((yr) => {
+            const list = groups.get(yr).sort((a, b) => b.hours_total - a.hours_total);
+            yearsEl.appendChild(renderSection(yr, list, "total"));
+          });
+        } else {
+          yearsEl.appendChild(renderSection("most played", library, "total"));
+        }
+      } catch {
+        meta.textContent = "steam api offline";
+        recentEl.innerHTML = `<li class="repo-desc">could not reach steam worker.</li>`;
+      }
+    })();
+  </script>
+</body>
+</html>
