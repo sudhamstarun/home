@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello, World — Tarun Sudhams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="../">tarun<span class="accent">.</span></a>
+      <ul class="nav-links">
+        <li><a href="../#about">About</a></li>
+        <li><a href="../#projects">Projects</a></li>
+        <li><a href="./">Writing</a></li>
+        <li><a href="../#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <article class="article">
+      <a class="back-link" href="./">← All notes</a>
+      <h1>Hello, World — Cleaning Up &amp; Starting Fresh</h1>
+      <p class="article-meta">December 28, 2026 · 2 min read</p>
+
+      <p>
+        I finally spent an evening cleaning up my GitHub profile — trimming years of old coursework, forks,
+        and half-finished experiments down from <strong>38 repositories</strong> to a focused set I actually stand behind.
+      </p>
+
+      <h2>What changed</h2>
+      <ul>
+        <li>Standardized every repository name and top-level folder on <code>kebab-case</code>.</li>
+        <li>Merged related CU Boulder coursework into a single private <code>msds-cu-boulder</code> repo.</li>
+        <li>Stripped out ~240 MB of duplicate raw filings, lock files, and unused browser binaries.</li>
+        <li>Modernized <code>hkjc-web-crawler</code> to Python 3 with <code>requests</code> and <code>BeautifulSoup</code>.</li>
+        <li>Shipped this lightweight static homepage in Catppuccin Mocha — zero build step, instant deploys.</li>
+      </ul>
+
+      <p>
+        Next up: sharing notes on agentic data-engineering workflows, running local models on Apple Silicon
+        with <code>local-ai</code>, and small lifestyle automations that are genuinely fun to use.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer container">
+    <span>© 2026 Tarun Sudhams</span>
+    <span class="muted">Built with pure HTML, CSS &amp; Catppuccin Mocha</span>
+  </footer>
+</body>
+</html>
