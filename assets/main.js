@@ -1,3 +1,41 @@
+// Light / dark mode toggle (respects system preference until toggled)
+(function themeToggle() {
+  const root = document.documentElement;
+  const saved = localStorage.getItem("theme");
+  const systemDark = () => window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+  function currentTheme() {
+    return root.getAttribute("data-theme") || (systemDark() ? "dark" : "light");
+  }
+
+  if (saved === "light" || saved === "dark") {
+    root.setAttribute("data-theme", saved);
+  }
+
+  const sidebar = document.querySelector(".prompt-bar");
+  if (!sidebar) return;
+
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "theme-toggle";
+  btn.setAttribute("aria-label", "Toggle light/dark theme");
+
+  function renderLabel() {
+    const mode = currentTheme();
+    btn.textContent = mode === "dark" ? "☀ light" : "☾ dark";
+  }
+  renderLabel();
+
+  btn.addEventListener("click", () => {
+    const next = currentTheme() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    localStorage.setItem("theme", next);
+    renderLabel();
+  });
+
+  sidebar.appendChild(btn);
+})();
+
 // Live Hong Kong clock
 (function hktClock() {
   const clockEl = document.getElementById("hkt-clock");
