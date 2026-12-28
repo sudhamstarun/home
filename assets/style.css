@@ -398,8 +398,9 @@ section {
 
 .roles {
   list-style: none;
+  margin-left: 9.5px;
   border-left: 1px solid var(--surface0);
-  padding-left: 1.15rem;
+  padding-left: 19px;
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
@@ -416,8 +417,8 @@ section {
 .role-item::before {
   content: "";
   position: absolute;
-  left: -1.42rem;
-  top: 0.65rem;
+  left: -24px;
+  top: 0.62rem;
   width: 7px;
   height: 7px;
   border-radius: 50%;
