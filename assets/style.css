@@ -170,17 +170,6 @@ a:hover {
   font-size: 0.94rem;
   text-decoration: none;
   white-space: nowrap;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-}
-
-.brand-mark {
-  width: 40px;
-  height: 40px;
-  border-radius: 9px;
-  flex-shrink: 0;
-  display: block;
 }
 
 .prompt .sigil {
