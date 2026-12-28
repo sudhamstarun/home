@@ -1,7 +1,6 @@
-// Live Hong Kong clock + playful status
+// Live Hong Kong clock
 (function hktClock() {
   const clockEl = document.getElementById("hkt-clock");
-  const statusEl = document.getElementById("hkt-status");
   if (!clockEl) return;
 
   function tick() {
@@ -12,17 +11,7 @@
       minute: "2-digit",
       hour12: false,
     });
-    const hm = fmt.format(now);
-    const hour = Number(hm.split(":")[0]);
-    clockEl.textContent = hm;
-
-    if (statusEl) {
-      let s = "probably sleeping";
-      if (hour >= 7 && hour < 9) s = "coffee";
-      else if (hour >= 9 && hour < 18) s = "building";
-      else if (hour >= 18 && hour < 23) s = "tinkering";
-      statusEl.textContent = `· ${s}`;
-    }
+    clockEl.textContent = fmt.format(now);
   }
 
   tick();
