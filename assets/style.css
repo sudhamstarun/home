@@ -97,11 +97,17 @@ a:hover {
 
 .top-nav a {
   color: var(--subtext0);
-  border-bottom: none;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 0.15rem;
 }
 
 .top-nav a:hover {
   color: var(--text);
+}
+
+.top-nav a.active {
+  color: var(--text);
+  border-bottom-color: var(--mauve);
 }
 
 /* Neofetch intro */

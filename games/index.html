@@ -15,10 +15,11 @@
     <header class="prompt-bar">
       <a class="prompt" href="../"><span class="path">~/games</span> <span class="sigil">$</span> steam --by-year</a>
       <nav class="top-nav">
-        <a href="../">home</a>
-        <a href="../career/">career</a>
-        <a href="../work/">work</a>
-        <a href="../writing/">notes</a>
+        <a href="/">home</a>
+        <a href="/career/">career</a>
+        <a href="/work/">work</a>
+        <a class="active" href="/games/">games</a>
+        <a href="/writing/">notes</a>
       </nav>
     </header>
 
@@ -54,12 +55,33 @@
       function makeRow(g, hrsLabel) {
         const li = document.createElement("li");
         li.className = "game-row";
-        const iconUrl = g.icon ? g.icon.replace(/\s+/g, "") : null;
-        const img = iconUrl
-          ? `<img src="${iconUrl}" alt="" width="24" height="24" loading="lazy" />`
-          : `<span class="game-icon-ph"></span>`;
-        li.innerHTML = `${img}<a href="${g.url}" target="_blank" rel="noopener"></a><span class="repo-star">${hrsLabel}</span>`;
-        li.querySelector("a").textContent = g.name;
+        const iconUrl = g.icon ? g.icon.replace(/\s+/g, "") : "";
+        const fallback = `https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/${g.appid}/capsule_231x87.jpg`;
+        const img = document.createElement("img");
+        img.width = 24;
+        img.height = 24;
+        img.loading = "lazy";
+        img.alt = "";
+        img.style.objectFit = "cover";
+        img.src = iconUrl || fallback;
+        img.onerror = () => {
+          if (img.src !== fallback) {
+            img.src = fallback;
+          } else {
+            img.replaceWith(Object.assign(document.createElement("span"), { className: "game-icon-ph" }));
+          }
+        };
+        const a = document.createElement("a");
+        a.href = g.url;
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.textContent = g.name;
+        const hrs = document.createElement("span");
+        hrs.className = "repo-star";
+        hrs.textContent = hrsLabel;
+        li.appendChild(img);
+        li.appendChild(a);
+        li.appendChild(hrs);
         return li;
       }
 
@@ -80,10 +102,7 @@
       }
 
       try {
-        let res = await fetch("../data/steam.json");
-        if (!res.ok) {
-          res = await fetch("https://tarunsud-steam.tarun-sudhams1997.workers.dev");
-        }
+        const res = await fetch("/data/steam.json");
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         meta.textContent = `${data.total_games} games in library · synced via steam web api`;
