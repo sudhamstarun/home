@@ -1,4 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#111113"/>
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="30" font-weight="700" fill="#f4f4f5">t<tspan fill="#71717a">.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#111113"/>
+  <!-- Geometric T + S interlocking stroke -->
+  <path d="M16 20H40" stroke="#f4f4f5" stroke-width="5" stroke-linecap="square"/>
+  <path d="M28 20V46" stroke="#f4f4f5" stroke-width="5" stroke-linecap="square"/>
+  <path d="M48 28H40C37.239 28 35 30.239 35 33C35 35.761 37.239 38 40 38H44C46.761 38 49 40.239 49 43C49 45.761 46.761 48 44 48H35" stroke="#a1a1aa" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
