@@ -1,0 +1,505 @@
+{
+  "recent": [
+    {
+      "appid": 4115450,
+      "name": "Phantom Blade Zero",
+      "hours_2weeks": 9.1,
+      "hours_total": 43.5,
+      "last_played": 0,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/4115450/ce420dc458dd3d7af276f48fbaa44a05876760dc.jpg",
+      "url": "https://store.steampowered.com/app/4115450/"
+    },
+    {
+      "appid": 3010850,
+      "name": "Gears of War: E-Day",
+      "hours_2weeks": 6.5,
+      "hours_total": 18.4,
+      "last_played": 0,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3010850/53a324b2edd5bccb96e8e9e6066dad6820e1e809.jpg",
+      "url": "https://store.steampowered.com/app/3010850/"
+    },
+    {
+      "appid": 570940,
+      "name": "DARK SOULS™: REMASTERED",
+      "hours_2weeks": 5.1,
+      "hours_total": 5.1,
+      "last_played": 0,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/570940/d74cfa4f3a2070f45ad8ce44e5f61a6507ee00b6.jpg",
+      "url": "https://store.steampowered.com/app/570940/"
+    }
+  ],
+  "top": [
+    {
+      "appid": 3010850,
+      "name": "Gears of War: E-Day",
+      "hours_2weeks": 6.5,
+      "hours_total": 18.4,
+      "last_played": 1798384801,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3010850/53a324b2edd5bccb96e8e9e6066dad6820e1e809.jpg",
+      "url": "https://store.steampowered.com/app/3010850/"
+    },
+    {
+      "appid": 570940,
+      "name": "DARK SOULS™: REMASTERED",
+      "hours_2weeks": 5.1,
+      "hours_total": 5.1,
+      "last_played": 1798355267,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/570940/d74cfa4f3a2070f45ad8ce44e5f61a6507ee00b6.jpg",
+      "url": "https://store.steampowered.com/app/570940/"
+    },
+    {
+      "appid": 4115450,
+      "name": "Phantom Blade Zero",
+      "hours_2weeks": 9.1,
+      "hours_total": 43.5,
+      "last_played": 1798122953,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/4115450/ce420dc458dd3d7af276f48fbaa44a05876760dc.jpg",
+      "url": "https://store.steampowered.com/app/4115450/"
+    },
+    {
+      "appid": 268910,
+      "name": "Cuphead",
+      "hours_2weeks": 0.0,
+      "hours_total": 5.7,
+      "last_played": 1796295908,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/268910/c19f1bd916b6d171e94089d03112ec4e4e4da84e.jpg",
+      "url": "https://store.steampowered.com/app/268910/"
+    },
+    {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "hours_2weeks": 0.0,
+      "hours_total": 7.0,
+      "last_played": 1794821560,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/431960/72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d.jpg",
+      "url": "https://store.steampowered.com/app/431960/"
+    },
+    {
+      "appid": 870780,
+      "name": "Control Ultimate Edition",
+      "hours_2weeks": 0.0,
+      "hours_total": 3.4,
+      "last_played": 1793434602,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/870780/3438e3a03c82194349d66f99ee642ba59cbcc3dc.jpg",
+      "url": "https://store.steampowered.com/app/870780/"
+    },
+    {
+      "appid": 2638890,
+      "name": "Onimusha: Way of the Sword",
+      "hours_2weeks": 0.0,
+      "hours_total": 2.6,
+      "last_played": 1792152647,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2638890/5eb7d3081d17f214b5b3c557933840c340814caa.jpg",
+      "url": "https://store.steampowered.com/app/2638890/"
+    },
+    {
+      "appid": 3751950,
+      "name": "Assassin's Creed Black Flag Resynced",
+      "hours_2weeks": 0.0,
+      "hours_total": 17.9,
+      "last_played": 1787153311,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3751950/07bbd08f5147d18c3e86c6216a33ad99683771d2.jpg",
+      "url": "https://store.steampowered.com/app/3751950/"
+    },
+    {
+      "appid": 1145360,
+      "name": "Hades",
+      "hours_2weeks": 0.0,
+      "hours_total": 32.7,
+      "last_played": 1784914891,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1145360/8a3fca36a00883e8066263ad35dd15d77a1f9abc.jpg",
+      "url": "https://store.steampowered.com/app/1145360/"
+    },
+    {
+      "appid": 731490,
+      "name": "Crash Bandicoot™ N. Sane Trilogy",
+      "hours_2weeks": 0.0,
+      "hours_total": 11.1,
+      "last_played": 1782838729,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/731490/26854575fde25d87574a42b0f2a5550f0b32c3a1.jpg",
+      "url": "https://store.steampowered.com/app/731490/"
+    },
+    {
+      "appid": 3768760,
+      "name": "007 First Light",
+      "hours_2weeks": 0.0,
+      "hours_total": 17.7,
+      "last_played": 1781974660,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3768760/feccaf73a3bde702d1978afff6ba6540bf5331fe.jpg",
+      "url": "https://store.steampowered.com/app/3768760/"
+    },
+    {
+      "appid": 860510,
+      "name": "Little Nightmares II",
+      "hours_2weeks": 0.0,
+      "hours_total": 0.2,
+      "last_played": 1780652610,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/860510/8875efb23a0fc1f079f227508d981f2cba82d735.jpg",
+      "url": "https://store.steampowered.com/app/860510/"
+    }
+  ],
+  "all": [
+    {
+      "appid": 3010850,
+      "name": "Gears of War: E-Day",
+      "hours_2weeks": 6.5,
+      "hours_total": 18.4,
+      "last_played": 1798384801,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3010850/53a324b2edd5bccb96e8e9e6066dad6820e1e809.jpg",
+      "url": "https://store.steampowered.com/app/3010850/"
+    },
+    {
+      "appid": 570940,
+      "name": "DARK SOULS™: REMASTERED",
+      "hours_2weeks": 5.1,
+      "hours_total": 5.1,
+      "last_played": 1798355267,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/570940/d74cfa4f3a2070f45ad8ce44e5f61a6507ee00b6.jpg",
+      "url": "https://store.steampowered.com/app/570940/"
+    },
+    {
+      "appid": 4115450,
+      "name": "Phantom Blade Zero",
+      "hours_2weeks": 9.1,
+      "hours_total": 43.5,
+      "last_played": 1798122953,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/4115450/ce420dc458dd3d7af276f48fbaa44a05876760dc.jpg",
+      "url": "https://store.steampowered.com/app/4115450/"
+    },
+    {
+      "appid": 268910,
+      "name": "Cuphead",
+      "hours_2weeks": 0.0,
+      "hours_total": 5.7,
+      "last_played": 1796295908,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/268910/c19f1bd916b6d171e94089d03112ec4e4e4da84e.jpg",
+      "url": "https://store.steampowered.com/app/268910/"
+    },
+    {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "hours_2weeks": 0.0,
+      "hours_total": 7.0,
+      "last_played": 1794821560,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/431960/72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d.jpg",
+      "url": "https://store.steampowered.com/app/431960/"
+    },
+    {
+      "appid": 870780,
+      "name": "Control Ultimate Edition",
+      "hours_2weeks": 0.0,
+      "hours_total": 3.4,
+      "last_played": 1793434602,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/870780/3438e3a03c82194349d66f99ee642ba59cbcc3dc.jpg",
+      "url": "https://store.steampowered.com/app/870780/"
+    },
+    {
+      "appid": 2638890,
+      "name": "Onimusha: Way of the Sword",
+      "hours_2weeks": 0.0,
+      "hours_total": 2.6,
+      "last_played": 1792152647,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2638890/5eb7d3081d17f214b5b3c557933840c340814caa.jpg",
+      "url": "https://store.steampowered.com/app/2638890/"
+    },
+    {
+      "appid": 3751950,
+      "name": "Assassin's Creed Black Flag Resynced",
+      "hours_2weeks": 0.0,
+      "hours_total": 17.9,
+      "last_played": 1787153311,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3751950/07bbd08f5147d18c3e86c6216a33ad99683771d2.jpg",
+      "url": "https://store.steampowered.com/app/3751950/"
+    },
+    {
+      "appid": 1145360,
+      "name": "Hades",
+      "hours_2weeks": 0.0,
+      "hours_total": 32.7,
+      "last_played": 1784914891,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1145360/8a3fca36a00883e8066263ad35dd15d77a1f9abc.jpg",
+      "url": "https://store.steampowered.com/app/1145360/"
+    },
+    {
+      "appid": 731490,
+      "name": "Crash Bandicoot™ N. Sane Trilogy",
+      "hours_2weeks": 0.0,
+      "hours_total": 11.1,
+      "last_played": 1782838729,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/731490/26854575fde25d87574a42b0f2a5550f0b32c3a1.jpg",
+      "url": "https://store.steampowered.com/app/731490/"
+    },
+    {
+      "appid": 3768760,
+      "name": "007 First Light",
+      "hours_2weeks": 0.0,
+      "hours_total": 17.7,
+      "last_played": 1781974660,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3768760/feccaf73a3bde702d1978afff6ba6540bf5331fe.jpg",
+      "url": "https://store.steampowered.com/app/3768760/"
+    },
+    {
+      "appid": 860510,
+      "name": "Little Nightmares II",
+      "hours_2weeks": 0.0,
+      "hours_total": 0.2,
+      "last_played": 1780652610,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/860510/8875efb23a0fc1f079f227508d981f2cba82d735.jpg",
+      "url": "https://store.steampowered.com/app/860510/"
+    },
+    {
+      "appid": 208650,
+      "name": "Batman™: Arkham Knight",
+      "hours_2weeks": 0.0,
+      "hours_total": 0.8,
+      "last_played": 1780644096,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/208650/f6c2ce13796844750dfbd01685fb009eeac4bf70.jpg",
+      "url": "https://store.steampowered.com/app/208650/"
+    },
+    {
+      "appid": 110800,
+      "name": "L.A. Noire",
+      "hours_2weeks": 0.0,
+      "hours_total": 0.2,
+      "last_played": 1780599037,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/110800/ee09d4d2552e52c78d139a3b6dbe60173079d9f8.jpg",
+      "url": "https://store.steampowered.com/app/110800/"
+    },
+    {
+      "appid": 292030,
+      "name": "The Witcher 3: Wild Hunt — Remastered",
+      "hours_2weeks": 0.0,
+      "hours_total": 3.8,
+      "last_played": 1780505996,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/292030/7b52d11edee478d652ef4e7103e00644bed2c74c.jpg",
+      "url": "https://store.steampowered.com/app/292030/"
+    },
+    {
+      "appid": 200260,
+      "name": "Batman: Arkham City GOTY",
+      "hours_2weeks": 0.0,
+      "hours_total": 11.3,
+      "last_played": 1780464412,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/200260/746ecf3ce44b2525eb7ad643e76a3b60913d2662.jpg",
+      "url": "https://store.steampowered.com/app/200260/"
+    },
+    {
+      "appid": 35140,
+      "name": "Batman: Arkham Asylum GOTY Edition",
+      "hours_2weeks": 0.0,
+      "hours_total": 11.9,
+      "last_played": 1779295460,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/35140/e52f91ecb0d3f20263e96fe188de1bcc8c91643e.jpg",
+      "url": "https://store.steampowered.com/app/35140/"
+    },
+    {
+      "appid": 1627720,
+      "name": "Lies of P",
+      "hours_2weeks": 0.0,
+      "hours_total": 2.6,
+      "last_played": 1779012994,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1627720/978b39341282c22c22264141f9618c36094b4214.jpg",
+      "url": "https://store.steampowered.com/app/1627720/"
+    },
+    {
+      "appid": 1237970,
+      "name": "Titanfall® 2",
+      "hours_2weeks": 0.0,
+      "hours_total": 8.4,
+      "last_played": 1778866045,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1237970/d73c7e572859bd7490947d1aeab5c33eda18fd64.jpg",
+      "url": "https://store.steampowered.com/app/1237970/"
+    },
+    {
+      "appid": 883710,
+      "name": "Resident Evil 2",
+      "hours_2weeks": 0.0,
+      "hours_total": 3.6,
+      "last_played": 1778844498,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/883710/86ef2fdebeced746313994ccf2d7afb1f2887bf0.jpg",
+      "url": "https://store.steampowered.com/app/883710/"
+    },
+    {
+      "appid": 728880,
+      "name": "Overcooked! 2",
+      "hours_2weeks": 0.0,
+      "hours_total": 5.0,
+      "last_played": 1754222126,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/728880/bac36f471109038ae0b40619de4109d475f86a54.jpg",
+      "url": "https://store.steampowered.com/app/728880/"
+    },
+    {
+      "appid": 1245620,
+      "name": "ELDEN RING",
+      "hours_2weeks": 0.0,
+      "hours_total": 1.5,
+      "last_played": 1750429023,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1245620/b6e290dd5a92ce98f89089a207733c70c41a1871.jpg",
+      "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "appid": 638230,
+      "name": "Journey",
+      "hours_2weeks": 0.0,
+      "hours_total": 0.5,
+      "last_played": 1749716153,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/638230/8538c0cb998e844ce5c78683f322e9ca81075a34.jpg",
+      "url": "https://store.steampowered.com/app/638230/"
+    },
+    {
+      "appid": 1091500,
+      "name": "Cyberpunk 2077",
+      "hours_2weeks": 0.0,
+      "hours_total": 5.9,
+      "last_played": 1741517428,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1091500/6897c3848f3e0350d512f59d5bae174a1e3739f9.jpg",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "appid": 501300,
+      "name": "What Remains of Edith Finch",
+      "hours_2weeks": 0.0,
+      "hours_total": 0.9,
+      "last_played": 1741491458,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/501300/f71d2d0caa02bf35eafb5031a3d50c034a389605.jpg",
+      "url": "https://store.steampowered.com/app/501300/"
+    },
+    {
+      "appid": 3058630,
+      "name": "Assetto Corsa EVO",
+      "hours_2weeks": 0.0,
+      "hours_total": 4.5,
+      "last_played": 1740214452,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3058630/3c9f583e44aa78842b75cc5c157204e9342f1b00.jpg",
+      "url": "https://store.steampowered.com/app/3058630/"
+    },
+    {
+      "appid": 414340,
+      "name": "Hellblade: Senua's Sacrifice",
+      "hours_2weeks": 0.0,
+      "hours_total": 1.7,
+      "last_played": 1739559916,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/414340/8a5d8f2d1cb52b21eaf4f6609592c6634731c962.jpg",
+      "url": "https://store.steampowered.com/app/414340/"
+    },
+    {
+      "appid": 244210,
+      "name": "Assetto Corsa",
+      "hours_2weeks": 0.0,
+      "hours_total": 2.0,
+      "last_played": 1738980024,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/244210/c35922c480816b55f18b2843c6d838ccbc8ff825.jpg",
+      "url": "https://store.steampowered.com/app/244210/"
+    },
+    {
+      "appid": 814380,
+      "name": "Sekiro™: Shadows Die Twice",
+      "hours_2weeks": 0.0,
+      "hours_total": 1.6,
+      "last_played": 1738414224,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/814380/2704fb9c5465045d00a5b19a0cb1e9bdabbd15cc.jpg",
+      "url": "https://store.steampowered.com/app/814380/"
+    },
+    {
+      "appid": 1222140,
+      "name": "Detroit: Become Human",
+      "hours_2weeks": 0.0,
+      "hours_total": 11.8,
+      "last_played": 1738402748,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1222140/3d9f5bc971d44398aef740c0d8e79a358be2e800.jpg",
+      "url": "https://store.steampowered.com/app/1222140/"
+    },
+    {
+      "appid": 286690,
+      "name": "Metro 2033 Redux",
+      "hours_2weeks": 0.0,
+      "hours_total": 4.1,
+      "last_played": 1737820178,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/286690/353ea01a045c084215bca95519808eaa7319ce0c.jpg",
+      "url": "https://store.steampowered.com/app/286690/"
+    },
+    {
+      "appid": 489830,
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "hours_2weeks": 0.0,
+      "hours_total": 0.6,
+      "last_played": 1737288733,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/489830/0dfe3eed5658f9fbd8b62f8021038c0a4190f21d.jpg",
+      "url": "https://store.steampowered.com/app/489830/"
+    },
+    {
+      "appid": 632470,
+      "name": "Disco Elysium",
+      "hours_2weeks": 0.0,
+      "hours_total": 21.8,
+      "last_played": 1737275987,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/632470/b681544caa931c7c1a6788e6e3e33cb42892d17c.jpg",
+      "url": "https://store.steampowered.com/app/632470/"
+    },
+    {
+      "appid": 805550,
+      "name": "Assetto Corsa Competizione",
+      "hours_2weeks": 0.0,
+      "hours_total": 6.5,
+      "last_played": 1720671157,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/805550/413dfe7829dd6e2776b7daef24c45b6f8f1f9ae5.jpg",
+      "url": "https://store.steampowered.com/app/805550/"
+    },
+    {
+      "appid": 284160,
+      "name": "BeamNG.drive",
+      "hours_2weeks": 0.0,
+      "hours_total": 0.1,
+      "last_played": 1716714789,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/284160/34f8997c32b2f463caf2014aab4a95109a896ecc.jpg",
+      "url": "https://store.steampowered.com/app/284160/"
+    },
+    {
+      "appid": 1282100,
+      "name": "Remnant II",
+      "hours_2weeks": 0.0,
+      "hours_total": 21.7,
+      "last_played": 1714659337,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1282100/7223e40d6e1d9a25db48cce857d1b83c5f2c5704.jpg",
+      "url": "https://store.steampowered.com/app/1282100/"
+    },
+    {
+      "appid": 2108330,
+      "name": "F1® 23",
+      "hours_2weeks": 0.0,
+      "hours_total": 54.4,
+      "last_played": 1706960673,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2108330/71ea543e1ea5d6898ec2012e48db08c6401b5365.jpg",
+      "url": "https://store.steampowered.com/app/2108330/"
+    },
+    {
+      "appid": 1066890,
+      "name": "Automobilista 2",
+      "hours_2weeks": 0.0,
+      "hours_total": 0.3,
+      "last_played": 1688568137,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1066890/c3099dee505501dc6ca8800ff9042495729d2903.jpg",
+      "url": "https://store.steampowered.com/app/1066890/"
+    },
+    {
+      "appid": 1134570,
+      "name": "F1 2021",
+      "hours_2weeks": 0.0,
+      "hours_total": 27.3,
+      "last_played": 1651679254,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1134570/6c4fec6f3465804f20b838fe1268a65ed4aafbf8.jpg",
+      "url": "https://store.steampowered.com/app/1134570/"
+    },
+    {
+      "appid": 1174180,
+      "name": "Red Dead Redemption 2",
+      "hours_2weeks": 0.0,
+      "hours_total": 1.8,
+      "last_played": 1649513271,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
+      "url": "https://store.steampowered.com/app/1174180/"
+    }
+  ],
+  "total_games": 56,
+  "updated_at": "2026-12-28T15:45:35.587549+00:00"
+}
