@@ -32,6 +32,7 @@ html {
   font-size: 14.5px;
   line-height: 1.75;
   -webkit-font-smoothing: antialiased;
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -62,18 +63,20 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.75rem;
+  flex-wrap: nowrap;
+  gap: 1rem;
   font-family: var(--mono);
   font-size: 0.86rem;
-  margin-bottom: 2.75rem;
-  padding-bottom: 0.9rem;
+  height: 44px;
+  margin-bottom: 2.5rem;
   border-bottom: 1px solid var(--surface0);
 }
 
 .prompt {
   color: var(--overlay1);
   border: none;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .prompt:hover {
@@ -91,8 +94,10 @@ a:hover {
 
 .top-nav {
   display: flex;
+  flex-wrap: nowrap;
   gap: 1.1rem;
   font-size: 0.86rem;
+  white-space: nowrap;
 }
 
 .top-nav a {
