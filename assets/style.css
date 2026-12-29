@@ -1,23 +1,25 @@
-/* Inspired by mitchellh.com — crisp, calm, high-craft minimal */
-:root {
-  --base: #ffffff;
-  --mantle: #f7f7f8;
-  --surface0: #e5e5e7;
-  --surface1: #d4d4d8;
-  --overlay0: #71717a;
-  --overlay1: #52525b;
-  --subtext0: #27272a;
-  --text: #111111;
-  --mauve: #111111;      /* single calm ink accent */
-  --blue: #2563eb;       /* clear, understated link color */
-  --green: #16a34a;      /* subtle current-role indicator dot */
-  --yellow: #52525b;
-  --peach: #111111;
+/* Light mode — crisp off-white + rich emerald green */
+:root,
+:root[data-theme="light"] {
+  --base: #f8faf8;
+  --mantle: #eef2ee;
+  --surface0: #d8e0d8;
+  --surface1: #bec9be;
+  --overlay0: #5c665d;
+  --overlay1: #414942;
+  --subtext0: #222923;
+  --text: #0f1410;
+  --mauve: #15803d;
+  --blue: #15803d;
+  --green: #15803d;
+  --wash: 5%;
+  --yellow: #414942;
+  --peach: #0f1410;
   --sans: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-/* Explicit light / dark override (falls back to system preference) */
+/* Dark mode — deep charcoal + signal green */
 :root[data-theme="dark"] {
   --base: #111113;
   --mantle: #18181b;
@@ -27,27 +29,12 @@
   --overlay1: #a1a1aa;
   --subtext0: #d4d4d8;
   --text: #f4f4f5;
-  --mauve: #f4f4f5;
-  --blue: #60a5fa;
+  --mauve: #4ade80;
+  --blue: #4ade80;
   --green: #4ade80;
+  --wash: 12%;
   --yellow: #a1a1aa;
   --peach: #f4f4f5;
-}
-
-:root[data-theme="light"] {
-  --base: #ffffff;
-  --mantle: #f7f7f8;
-  --surface0: #e5e5e7;
-  --surface1: #d4d4d8;
-  --overlay0: #71717a;
-  --overlay1: #52525b;
-  --subtext0: #27272a;
-  --text: #111111;
-  --mauve: #111111;
-  --blue: #2563eb;
-  --green: #16a34a;
-  --yellow: #52525b;
-  --peach: #111111;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -60,20 +47,13 @@
     --overlay1: #a1a1aa;
     --subtext0: #d4d4d8;
     --text: #f4f4f5;
-    --mauve: #f4f4f5;
-    --blue: #60a5fa;
+    --mauve: #4ade80;
+    --blue: #4ade80;
     --green: #4ade80;
+    --wash: 12%;
     --yellow: #a1a1aa;
     --peach: #f4f4f5;
   }
-}
-
-:root[data-theme="dark"] a {
-  text-decoration-color: rgba(96, 165, 250, 0.4);
-}
-
-:root[data-theme="light"] a {
-  text-decoration-color: rgba(37, 99, 235, 0.35);
 }
 
 .theme-toggle {
@@ -93,7 +73,64 @@
 
 .theme-toggle:hover {
   color: var(--text);
-  border-color: var(--surface1);
+  border-color: var(--blue);
+}
+
+.sec-title {
+  color: var(--blue);
+}
+
+/* Coordinated green accents across the site */
+body {
+  border-top: 3px solid var(--blue);
+  background-image: radial-gradient(
+    900px 420px at 0% 0%,
+    color-mix(in srgb, var(--blue) var(--wash), transparent),
+    transparent 65%
+  );
+}
+
+.wordmark {
+  font-family: var(--mono);
+  font-weight: 800;
+  font-size: 1.7rem;
+  letter-spacing: -0.06em;
+  line-height: 1;
+  color: var(--text);
+  display: inline-block;
+}
+
+.wordmark .wm-dot {
+  color: var(--blue);
+}
+
+.top-nav a.active {
+  color: var(--blue);
+  background: color-mix(in srgb, var(--blue) 12%, transparent);
+  border-left-color: var(--blue);
+  border-radius: 0 6px 6px 0;
+  padding-right: 0.65rem;
+}
+
+.intro strong {
+  color: var(--text);
+  background: color-mix(in srgb, var(--blue) 14%, transparent);
+  padding: 0.02em 0.28em;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.company-name {
+  color: var(--text);
+}
+
+.role-item.current::before {
+  background: var(--blue);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--blue) 22%, transparent);
+}
+
+.footer-icons a:hover {
+  color: var(--blue);
 }
 
 * {
@@ -523,8 +560,12 @@ footer a:hover {
 }
 
 @media (max-width: 720px) {
+  html {
+    font-size: 15px;
+  }
+
   body {
-    padding: 2rem 1rem 3rem;
+    padding: 1.5rem 1.1rem 2.75rem;
   }
 
   .wrap {
@@ -539,33 +580,62 @@ footer a:hover {
 
   .prompt-bar {
     position: static;
-    flex-direction: row;
+    display: grid;
+    grid-template-columns: 1fr auto;
     align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
+    gap: 0.95rem 1rem;
     padding-bottom: 0.85rem;
     margin-bottom: 2rem;
     border-bottom: 1px solid var(--surface0);
   }
 
+  .prompt {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .theme-toggle {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+
   .top-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
     flex-direction: row;
     flex-wrap: nowrap;
-    gap: 0.85rem;
-    font-size: 0.8rem;
+    gap: 1.05rem;
+    font-size: 0.86rem;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 0.15rem;
+  }
+
+  .top-nav::-webkit-scrollbar {
+    display: none;
   }
 
   .top-nav a {
     border-left: none;
     padding-left: 0;
     margin-left: 0;
-    border-bottom: 1.5px solid transparent;
-    padding-bottom: 0.1rem;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 0.2rem;
+    flex-shrink: 0;
   }
 
   .top-nav a.active {
+    background: none;
+    border-radius: 0;
+    padding-right: 0;
     border-left-color: transparent;
     border-bottom-color: var(--blue);
+  }
+
+  .intro h1 {
+    font-size: 1.4rem;
   }
 
   .kv {
@@ -574,7 +644,17 @@ footer a:hover {
   }
 
   .kv dd {
-    margin-bottom: 0.55rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .repo-row {
+    grid-template-columns: 1fr auto;
+    gap: 0.2rem 0.75rem;
+  }
+
+  .repo-row a,
+  .repo-row strong {
+    overflow-wrap: anywhere;
   }
 
   .role-item,
@@ -582,5 +662,29 @@ footer a:hover {
     grid-template-columns: 1fr;
     flex-direction: column;
     gap: 0.1rem;
+  }
+
+  .game-row {
+    gap: 0.6rem;
+    font-size: 0.84rem;
+  }
+
+  footer {
+    margin-top: 2.75rem;
+  }
+}
+
+@media (max-width: 440px) {
+  .repo-row {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .repo-star {
+    order: 2;
+  }
+
+  .repo-desc {
+    order: 3;
   }
 }

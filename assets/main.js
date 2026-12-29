@@ -15,6 +15,15 @@
   const sidebar = document.querySelector(".prompt-bar");
   if (!sidebar) return;
 
+  // Replace sidebar <img> with crisp theme-reactive ts. wordmark
+  const markImg = sidebar.querySelector(".brand-mark");
+  if (markImg && markImg.tagName === "IMG") {
+    const wm = document.createElement("span");
+    wm.className = "wordmark";
+    wm.innerHTML = `ts<span class="wm-dot">.</span>`;
+    markImg.replaceWith(wm);
+  }
+
   const btn = document.createElement("button");
   btn.type = "button";
   btn.className = "theme-toggle";
