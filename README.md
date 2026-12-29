@@ -13,7 +13,7 @@
 
 ## Overview
 
-Lightweight static site built with plain HTML, CSS, and vanilla JavaScript — **JetBrains Mono** with crisp light/dark system theming, hosted on Cloudflare Workers from this private repo.
+Lightweight static site built with plain HTML, CSS, and vanilla JavaScript — **JetBrains Mono** with crisp light/dark system theming, hosted on Cloudflare Workers from this public repo.
 
 ## Structure
 
