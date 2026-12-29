@@ -34,8 +34,35 @@ jobs:
           recent_raw = get(f"https://api.steampowered.com/IPlayerService/GetRecentlyPlayedGames/v1/?{qs}&count=10")
           owned_raw = get(f"https://api.steampowered.com/IPlayerService/GetOwnedGames/v1/?{qs}&include_appinfo=1&include_played_free_games=1")
 
+          recent_list = recent_raw.get("response", {}).get("games", [])
+          owned_played = [g for g in owned_raw.get("response", {}).get("games", []) if g.get("playtime_forever", 0) > 0]
+          appids = sorted({g["appid"] for g in recent_list + owned_played})
+
+          covers = {}
+          if appids:
+              try:
+                  browse_payload = json.dumps({
+                      "ids": [{"appid": i} for i in appids],
+                      "context": {"language": "english", "country_code": "US", "steam_realm": 1},
+                      "data_request": {"include_assets": True, "include_assets_without_overrides": True},
+                  })
+                  browse_url = "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=" + urllib.parse.quote(browse_payload)
+                  for item in get(browse_url).get("response", {}).get("store_items", []):
+                      assets = item.get("assets", {})
+                      fmt = assets.get("asset_url_format", "")
+                      cap = assets.get("library_capsule_2x") or assets.get("library_capsule")
+                      if fmt and cap:
+                          rel = fmt.replace("${FILENAME}", cap).split("?")[0]
+                          covers[item["appid"]] = (f"https://shared.cloudflare.steamstatic.com/store_item_assets/{rel}", "portrait")
+                      elif fmt and assets.get("header"):
+                          rel = fmt.replace("${FILENAME}", assets["header"]).split("?")[0]
+                          covers[item["appid"]] = (f"https://shared.cloudflare.steamstatic.com/store_item_assets/{rel}", "landscape")
+              except Exception:
+                  pass
+
           def map_game(g):
               icon = g.get("img_icon_url")
+              cover, cover_aspect = covers.get(g["appid"], (None, "portrait"))
               return {
                   "appid": g["appid"],
                   "name": g["name"],
@@ -43,12 +70,14 @@ jobs:
                   "hours_total": round(g.get("playtime_forever", 0) / 60, 1),
                   "last_played": g.get("rtime_last_played", 0),
                   "icon": f"https://media.steampowered.com/steamcommunity/public/images/apps/{g['appid']}/{icon}.jpg" if icon else None,
+                  "cover": cover,
+                  "cover_aspect": cover_aspect,
                   "url": f"https://store.steampowered.com/app/{g['appid']}/",
               }
 
-          recent = [map_game(g) for g in recent_raw.get("response", {}).get("games", [])]
+          recent = [map_game(g) for g in recent_list]
           all_games = sorted(
-              (map_game(g) for g in owned_raw.get("response", {}).get("games", []) if g.get("playtime_forever", 0) > 0),
+              (map_game(g) for g in owned_played),
               key=lambda g: (g["last_played"], g["hours_total"]),
               reverse=True,
           )

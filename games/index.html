@@ -29,14 +29,9 @@
         <div class="meta" id="steam-meta">loading steam library…</div>
       </div>
 
-      <section>
-        <h2 class="sec-title">recently played (2 weeks)</h2>
-        <ul class="rows" id="steam-recent">
-          <li class="repo-desc">fetching from steam…</li>
-        </ul>
-      </section>
-
-      <div id="steam-years"></div>
+      <div id="steam-years">
+        <p class="repo-desc">fetching from steam…</p>
+      </div>
     </main>
 
     <footer>
@@ -59,55 +54,111 @@
   <script>
     (async function loadSteam() {
       const meta = document.getElementById("steam-meta");
-      const recentEl = document.getElementById("steam-recent");
       const yearsEl = document.getElementById("steam-years");
 
-      function makeRow(g, hrsLabel) {
-        const li = document.createElement("li");
-        li.className = "game-row";
-        const iconUrl = g.icon ? g.icon.replace(/\s+/g, "") : "";
-        const fallback = `https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/${g.appid}/capsule_231x87.jpg`;
-        const img = document.createElement("img");
-        img.width = 24;
-        img.height = 24;
-        img.loading = "lazy";
-        img.alt = "";
-        img.style.objectFit = "cover";
-        img.src = iconUrl || fallback;
-        img.onerror = () => {
-          if (img.src !== fallback) {
-            img.src = fallback;
-          } else {
-            img.replaceWith(Object.assign(document.createElement("span"), { className: "game-icon-ph" }));
-          }
-        };
+      function makeCard(g) {
         const a = document.createElement("a");
+        a.className = "game-card";
         a.href = g.url;
         a.target = "_blank";
         a.rel = "noopener";
-        a.textContent = g.name;
+
+        const media = document.createElement("div");
+        media.className = "game-card-media";
+
+        const base = `https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/${g.appid}`;
+        const iconUrl = g.icon ? g.icon.replace(/\s+/g, "") : "";
+        const candidates = [
+          g.cover ? { src: g.cover, aspect: g.cover_aspect || "portrait" } : null,
+          { src: `${base}/library_600x900_2x.jpg`, aspect: "portrait" },
+          { src: `${base}/library_600x900.jpg`, aspect: "portrait" },
+          { src: `${base}/header.jpg`, aspect: "landscape" },
+          iconUrl ? { src: iconUrl, aspect: "landscape" } : null,
+        ].filter(Boolean);
+
+        // Dedupe by URL while preserving priority order
+        const seen = new Set();
+        const fallbacks = candidates.filter((c) => {
+          if (seen.has(c.src)) return false;
+          seen.add(c.src);
+          return true;
+        });
+
+        let fallbackIdx = 0;
+
+        const img = document.createElement("img");
+        img.loading = "lazy";
+        img.decoding = "async";
+        img.alt = g.name;
+
+        function applyCandidate(candidate) {
+          const isLandscape = candidate.aspect === "landscape";
+          media.classList.toggle("is-landscape", isLandscape);
+          if (isLandscape) {
+            media.style.setProperty("--bg-art", `url("${candidate.src}")`);
+          } else {
+            media.style.removeProperty("--bg-art");
+          }
+          img.src = candidate.src;
+        }
+
+        applyCandidate(fallbacks[fallbackIdx]);
+        img.onerror = () => {
+          fallbackIdx += 1;
+          if (fallbackIdx < fallbacks.length) {
+            applyCandidate(fallbacks[fallbackIdx]);
+          } else {
+            media.classList.remove("is-landscape");
+            media.style.removeProperty("--bg-art");
+            const ph = document.createElement("div");
+            ph.className = "game-card-ph";
+            ph.textContent = g.name;
+            img.replaceWith(ph);
+          }
+        };
+        media.appendChild(img);
+
+        const body = document.createElement("div");
+        body.className = "game-card-meta";
+
+        const title = document.createElement("span");
+        title.className = "game-card-title";
+        title.textContent = g.name;
+        title.title = g.name;
+
         const hrs = document.createElement("span");
-        hrs.className = "repo-star";
-        hrs.textContent = hrsLabel;
-        li.appendChild(img);
-        li.appendChild(a);
-        li.appendChild(hrs);
-        return li;
+        hrs.className = "game-card-hours";
+        hrs.textContent = `${g.hours_total}h`;
+
+        body.appendChild(title);
+        body.appendChild(hrs);
+        a.appendChild(media);
+        a.appendChild(body);
+        return a;
       }
 
-      function renderSection(title, games, mode) {
+      function renderSection(title, games) {
         const sec = document.createElement("section");
+        const head = document.createElement("div");
+        head.className = "sec-head";
+
         const h2 = document.createElement("h2");
         h2.className = "sec-title";
         h2.textContent = title;
-        const ul = document.createElement("ul");
-        ul.className = "rows";
-        games.forEach((g) => {
-          const hrs = mode === "recent" ? `${g.hours_2weeks}h / 2w` : `${g.hours_total}h`;
-          ul.appendChild(makeRow(g, hrs));
-        });
-        sec.appendChild(h2);
-        sec.appendChild(ul);
+
+        const count = document.createElement("span");
+        count.className = "sec-more";
+        count.textContent = `${games.length} ${games.length === 1 ? "game" : "games"}`;
+
+        head.appendChild(h2);
+        head.appendChild(count);
+
+        const grid = document.createElement("div");
+        grid.className = "game-grid";
+        games.forEach((g) => grid.appendChild(makeCard(g)));
+
+        sec.appendChild(head);
+        sec.appendChild(grid);
         return sec;
       }
 
@@ -116,14 +167,6 @@
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         meta.textContent = `${data.total_games} games in library · synced via steam web api`;
-
-        recentEl.innerHTML = "";
-        const recent = data.recent || [];
-        if (!recent.length) {
-          recentEl.innerHTML = `<li class="repo-desc">nothing played in the last 2 weeks.</li>`;
-        } else {
-          recent.forEach((g) => recentEl.appendChild(makeRow(g, `${g.hours_2weeks}h / 2w`)));
-        }
 
         yearsEl.innerHTML = "";
         const library = data.all || data.top || [];
@@ -145,14 +188,14 @@
           });
           sortedYears.forEach((yr) => {
             const list = groups.get(yr).sort((a, b) => b.hours_total - a.hours_total);
-            yearsEl.appendChild(renderSection(yr, list, "total"));
+            yearsEl.appendChild(renderSection(yr, list));
           });
         } else {
-          yearsEl.appendChild(renderSection("most played", library, "total"));
+          yearsEl.appendChild(renderSection("most played", library));
         }
       } catch {
         meta.textContent = "steam api offline";
-        recentEl.innerHTML = `<li class="repo-desc">could not reach steam worker.</li>`;
+        yearsEl.innerHTML = `<p class="repo-desc">could not reach steam worker.</p>`;
       }
     })();
   </script>

@@ -482,35 +482,105 @@ section {
   white-space: nowrap;
 }
 
-/* Steam game rows */
-.game-row {
+/* Steam Big Picture portrait cards */
+.game-grid {
   display: grid;
-  grid-template-columns: 24px 1fr auto;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.75rem;
-  align-items: center;
-  font-size: 0.88rem;
 }
 
-.game-row img,
-.game-icon-ph {
-  width: 24px;
-  height: 24px;
-  border-radius: 3px;
+.game-card {
+  display: flex;
+  flex-direction: column;
   background: var(--mantle);
   border: 1px solid var(--surface0);
+  border-radius: 6px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color 0.16s ease, transform 0.16s ease, background-color 0.16s ease;
+}
+
+.game-card:hover {
+  border-color: var(--blue);
+  background: color-mix(in srgb, var(--blue) 4%, var(--mantle));
+  transform: translateY(-2px);
+}
+
+.game-card-media {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  width: 100%;
+  background: var(--surface0);
+  border-bottom: 1px solid var(--surface0);
+  overflow: hidden;
+}
+
+.game-card-media img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   display: block;
 }
 
-.game-row a {
-  text-decoration: none;
+/* Crisp blurred backdrop when falling back to landscape header art */
+.game-card-media.is-landscape::before {
+  content: "";
+  position: absolute;
+  inset: -14px;
+  background-image: var(--bg-art);
+  background-size: cover;
+  background-position: center;
+  filter: blur(18px) brightness(0.65) saturate(1.1);
+  transform: scale(1.08);
+  z-index: 0;
+}
+
+.game-card-media.is-landscape img {
+  object-fit: contain;
+}
+
+.game-card-ph {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--overlay1);
+  background: var(--mantle);
+}
+
+.game-card-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem;
+  padding: 0.4rem 0.5rem;
+  font-size: 0.7rem;
+}
+
+.game-card-title {
+  color: var(--text);
+  font-weight: 500;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
-.game-row a:hover {
-  text-decoration: underline;
-  text-decoration-color: var(--text);
+.game-card:hover .game-card-title {
+  color: var(--blue);
+}
+
+.game-card-hours {
+  color: var(--overlay0);
+  font-size: 0.68rem;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* Footer */
@@ -664,13 +734,19 @@ footer a:hover {
     gap: 0.1rem;
   }
 
-  .game-row {
-    gap: 0.6rem;
-    font-size: 0.84rem;
+  .game-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.65rem;
   }
 
   footer {
     margin-top: 2.75rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .game-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
