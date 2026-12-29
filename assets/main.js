@@ -149,7 +149,7 @@
     whoami: () =>
       "tarun — senior ai engineer in hong kong. local models, x100vi, keyboards, coffee, games.",
     ls: () =>
-      "career/   work/   writing/   .dotfiles   local-ai/",
+      "career/   work/   writing/   .dotfiles   llm-ctl/",
     gear: () =>
       "camera:   fujifilm x100vi\ncompute:  apple silicon (ollama + mlx + pi)\nrig:      ghostty · tmux · neovim · zsh · starship\ncoffee:   the real dependency before git pull",
     setup: () =>
