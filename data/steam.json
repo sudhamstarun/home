@@ -1,17 +1,6 @@
 {
   "recent": [
     {
-      "appid": 4115450,
-      "name": "Phantom Blade Zero",
-      "hours_2weeks": 6.9,
-      "hours_total": 43.5,
-      "last_played": 0,
-      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/4115450/ce420dc458dd3d7af276f48fbaa44a05876760dc.jpg",
-      "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/4115450/471e77854910665c03eb9a53ad06f2ac12903acd/library_capsule_2x.jpg",
-      "cover_aspect": "portrait",
-      "url": "https://store.steampowered.com/app/4115450/"
-    },
-    {
       "appid": 3010850,
       "name": "Gears of War: E-Day",
       "hours_2weeks": 6.5,
@@ -21,6 +10,17 @@
       "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3010850/f81b268dd5cb697bb6fc73e718f3a57a70657211/library_capsule_2x.jpg",
       "cover_aspect": "portrait",
       "url": "https://store.steampowered.com/app/3010850/"
+    },
+    {
+      "appid": 4115450,
+      "name": "Phantom Blade Zero",
+      "hours_2weeks": 5.4,
+      "hours_total": 43.5,
+      "last_played": 0,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/4115450/ce420dc458dd3d7af276f48fbaa44a05876760dc.jpg",
+      "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/4115450/471e77854910665c03eb9a53ad06f2ac12903acd/library_capsule_2x.jpg",
+      "cover_aspect": "portrait",
+      "url": "https://store.steampowered.com/app/4115450/"
     },
     {
       "appid": 570940,
@@ -60,7 +60,7 @@
     {
       "appid": 4115450,
       "name": "Phantom Blade Zero",
-      "hours_2weeks": 6.9,
+      "hours_2weeks": 5.4,
       "hours_total": 43.5,
       "last_played": 1798122953,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/4115450/ce420dc458dd3d7af276f48fbaa44a05876760dc.jpg",
@@ -194,7 +194,7 @@
     {
       "appid": 4115450,
       "name": "Phantom Blade Zero",
-      "hours_2weeks": 6.9,
+      "hours_2weeks": 5.4,
       "hours_total": 43.5,
       "last_played": 1798122953,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/4115450/ce420dc458dd3d7af276f48fbaa44a05876760dc.jpg",
@@ -611,5 +611,5 @@
     }
   ],
   "total_games": 56,
-  "updated_at": "2026-12-31T13:33:49.794157+00:00"
+  "updated_at": "2026-12-31T22:53:57.936112+00:00"
 }
