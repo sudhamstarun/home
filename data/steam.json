@@ -32,9 +32,31 @@
       "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/570940/library_600x900_2x.jpg",
       "cover_aspect": "portrait",
       "url": "https://store.steampowered.com/app/570940/"
+    },
+    {
+      "appid": 548430,
+      "name": "Deep Rock Galactic",
+      "hours_2weeks": 1.1,
+      "hours_total": 1.1,
+      "last_played": 0,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/548430/e033e23c29a192a17c16a7645a2b423ac64ff447.jpg",
+      "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/548430/library_600x900_2x.jpg",
+      "cover_aspect": "portrait",
+      "url": "https://store.steampowered.com/app/548430/"
     }
   ],
   "top": [
+    {
+      "appid": 548430,
+      "name": "Deep Rock Galactic",
+      "hours_2weeks": 1.1,
+      "hours_total": 1.1,
+      "last_played": 1798815910,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/548430/e033e23c29a192a17c16a7645a2b423ac64ff447.jpg",
+      "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/548430/library_600x900_2x.jpg",
+      "cover_aspect": "portrait",
+      "url": "https://store.steampowered.com/app/548430/"
+    },
     {
       "appid": 3010850,
       "name": "Gears of War: E-Day",
@@ -155,20 +177,20 @@
       "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3768760/1159a696d257cbeb3f4479be3466cfba2ae938a0/library_600x900_2x.jpg",
       "cover_aspect": "portrait",
       "url": "https://store.steampowered.com/app/3768760/"
-    },
-    {
-      "appid": 860510,
-      "name": "Little Nightmares II",
-      "hours_2weeks": 0.0,
-      "hours_total": 0.2,
-      "last_played": 1780652610,
-      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/860510/8875efb23a0fc1f079f227508d981f2cba82d735.jpg",
-      "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/860510/library_600x900_2x.jpg",
-      "cover_aspect": "portrait",
-      "url": "https://store.steampowered.com/app/860510/"
     }
   ],
   "all": [
+    {
+      "appid": 548430,
+      "name": "Deep Rock Galactic",
+      "hours_2weeks": 1.1,
+      "hours_total": 1.1,
+      "last_played": 1798815910,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/548430/e033e23c29a192a17c16a7645a2b423ac64ff447.jpg",
+      "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/548430/library_600x900_2x.jpg",
+      "cover_aspect": "portrait",
+      "url": "https://store.steampowered.com/app/548430/"
+    },
     {
       "appid": 3010850,
       "name": "Gears of War: E-Day",
@@ -611,5 +633,5 @@
     }
   ],
   "total_games": 58,
-  "updated_at": "2027-01-01T14:01:30.843919+00:00"
+  "updated_at": "2027-01-01T22:57:13.823972+00:00"
 }
