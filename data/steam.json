@@ -3,8 +3,8 @@
     {
       "appid": 3010850,
       "name": "Gears of War: E-Day",
-      "hours_2weeks": 6.5,
-      "hours_total": 18.4,
+      "hours_2weeks": 7.9,
+      "hours_total": 19.9,
       "last_played": 0,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3010850/53a324b2edd5bccb96e8e9e6066dad6820e1e809.jpg",
       "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3010850/f81b268dd5cb697bb6fc73e718f3a57a70657211/library_capsule_2x.jpg",
@@ -38,9 +38,9 @@
     {
       "appid": 3010850,
       "name": "Gears of War: E-Day",
-      "hours_2weeks": 6.5,
-      "hours_total": 18.4,
-      "last_played": 1798384801,
+      "hours_2weeks": 7.9,
+      "hours_total": 19.9,
+      "last_played": 1798811300,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3010850/53a324b2edd5bccb96e8e9e6066dad6820e1e809.jpg",
       "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3010850/f81b268dd5cb697bb6fc73e718f3a57a70657211/library_capsule_2x.jpg",
       "cover_aspect": "portrait",
@@ -172,9 +172,9 @@
     {
       "appid": 3010850,
       "name": "Gears of War: E-Day",
-      "hours_2weeks": 6.5,
-      "hours_total": 18.4,
-      "last_played": 1798384801,
+      "hours_2weeks": 7.9,
+      "hours_total": 19.9,
+      "last_played": 1798811300,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3010850/53a324b2edd5bccb96e8e9e6066dad6820e1e809.jpg",
       "cover": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3010850/f81b268dd5cb697bb6fc73e718f3a57a70657211/library_capsule_2x.jpg",
       "cover_aspect": "portrait",
@@ -610,6 +610,6 @@
       "url": "https://store.steampowered.com/app/1174180/"
     }
   ],
-  "total_games": 56,
-  "updated_at": "2027-01-01T04:14:57.051676+00:00"
+  "total_games": 58,
+  "updated_at": "2027-01-01T14:01:30.843919+00:00"
 }
